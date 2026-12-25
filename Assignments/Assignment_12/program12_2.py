@@ -34,6 +34,8 @@ def DisplayFactors(iNo):
         if (iNo % i) == 0:
             print(i,"\t")
 
+    print(iNo)
+
     print()
 
 def main():
